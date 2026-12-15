@@ -3,7 +3,7 @@
   "displayName": "Nocturne Slate",
   "description": "A neutral slate dark theme — coral keywords, teal literals, blue strings, gold functions. Inspired by the egui syntax highlighting palette (not affiliated).",
   "version": "0.1.0",
-  "publisher": "nocturne-themes",
+  "publisher": "r-seize",
   "license": "BSD-2-Clause",
   "engines": {
     "vscode": "^1.70.0"
