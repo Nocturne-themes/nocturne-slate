@@ -1,0 +1,21 @@
+# Files excluded from the packaged extension
+
+.vscode/**
+.vscode-test/**
+.gitignore
+.gitattributes
+*.vsix
+
+# Dev files
+.eslintrc*
+.prettierrc*
+tsconfig.json
+webpack.config.js
+esbuild.config.js
+
+# Docs not needed at runtime
+CONTRIBUTING.md
+
+# OS
+.DS_Store
+Thumbs.db

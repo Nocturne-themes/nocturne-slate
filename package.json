@@ -1,0 +1,44 @@
+{
+  "name": "nocturne-slate",
+  "displayName": "Nocturne Slate",
+  "description": "A neutral slate dark theme — coral keywords, teal literals, blue strings, gold functions. Inspired by the egui syntax highlighting palette (not affiliated).",
+  "version": "0.1.0",
+  "publisher": "nocturne-themes",
+  "license": "BSD-2-Clause",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "nocturne",
+    "grey",
+    "slate",
+    "rust",
+    "dark"
+  ],
+  "galleryBanner": {
+    "color": "#1B1B1B",
+    "theme": "dark"
+  },
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nocturne-themes/nocturne-slate"
+  },
+  "bugs": {
+    "url": "https://github.com/Nocturne-themes/nocturne-slate/issues"
+  },
+  "homepage": "https://github.com/Nocturne-themes/nocturne-slate#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Nocturne Slate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nocturne-slate-color-theme.json"
+      }
+    ]
+  }
+}
